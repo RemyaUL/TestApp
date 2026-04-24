@@ -1,5 +1,5 @@
 import axios from 'axios'
-
+//To create a new instance of axios
 const axiosInstance=axios.create({
     baseURL:'http://localhost:4000'
 })

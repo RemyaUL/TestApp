@@ -32,10 +32,14 @@ const Navbar = () => {
             MyBlog
           </Typography>
           {!token && (
+            <>
           <Link to="/login"><Button style={{color:'white'}}>Login</Button></Link>
+          <Link to="/"><Button style={{color:'white'}}>Home</Button></Link>
+          </>
           )}
           {token && (
             <>
+            <Link to="/"><Button style={{color:'white'}}>Home</Button></Link>
            <Link to="/add"><Button style={{color:'white'}}>Add Blog</Button></Link>
          
             <Button color="inherit" onClick={removeUser}>Logout</Button>

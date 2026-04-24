@@ -26,17 +26,11 @@ router.post('/login',async(req,res)=>{
             const payload={uname:req.body.username,pwd:req.body.password};
             const token=jwt.sign(payload,"secret")
             res.status(200).send({message:"Login successful",usertoken:token})
-
-
         }
     }
     catch(error){
         console.log(error)
-
-    }
-    
+    }    
 })
-
-
 
 module.exports=router
